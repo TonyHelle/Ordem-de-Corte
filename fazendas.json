@@ -1,0 +1,2006 @@
+[
+  {
+    "name": "3 União",
+    "code": "1051",
+    "lat": -18.8456903,
+    "lon": -48.6018456
+  },
+  {
+    "name": "Agua Branca",
+    "code": "2199",
+    "lat": -18.5386444,
+    "lon": -48.6753188
+  },
+  {
+    "name": "Agua Branca",
+    "code": "1554",
+    "lat": -18.5275194,
+    "lon": -48.6838928
+  },
+  {
+    "name": "Agua Branca",
+    "code": "1120",
+    "lat": -18.5275193,
+    "lon": -48.6838927
+  },
+  {
+    "name": "Águas Cristalinas",
+    "code": "2145",
+    "lat": -18.9565531,
+    "lon": -48.6071364
+  },
+  {
+    "name": "Alvorada",
+    "code": "2038",
+    "lat": -18.728898,
+    "lon": -48.66658
+  },
+  {
+    "name": "Andaluzia",
+    "code": "2092",
+    "lat": -18.8399048,
+    "lon": -48.5520347
+  },
+  {
+    "name": "Aparecida",
+    "code": "2129",
+    "lat": -18.6130645,
+    "lon": -48.6704048
+  },
+  {
+    "name": "Babilônia",
+    "code": "1121",
+    "lat": -18.9951429,
+    "lon": -48.8138164
+  },
+  {
+    "name": "Babilônia",
+    "code": "1112",
+    "lat": -18.9711205,
+    "lon": -48.8290687
+  },
+  {
+    "name": "Babilônia",
+    "code": "2108",
+    "lat": -18.9609302,
+    "lon": -48.6670435
+  },
+  {
+    "name": "Babilônia",
+    "code": "1122",
+    "lat": -18.9539952,
+    "lon": -48.6972366
+  },
+  {
+    "name": "Babilônia",
+    "code": "1115",
+    "lat": -18.9100914,
+    "lon": -48.6627054
+  },
+  {
+    "name": "Babilônia e Santa Maria",
+    "code": "1576",
+    "lat": -18.93528261,
+    "lon": -48.80539602
+  },
+  {
+    "name": "Babilônia e Santa Maria",
+    "code": "1575",
+    "lat": -18.91258496,
+    "lon": -48.79025084
+  },
+  {
+    "name": "Babilonia I",
+    "code": "2124",
+    "lat": -18.8883099,
+    "lon": -48.6026949
+  },
+  {
+    "name": "Barra",
+    "code": "2088",
+    "lat": -18.7388852,
+    "lon": -48.5869565
+  },
+  {
+    "name": "Barra Das Cabaças",
+    "code": "2195",
+    "lat": -18.6770487,
+    "lon": -48.6518326
+  },
+  {
+    "name": "Barra Grande",
+    "code": "2144",
+    "lat": -18.6971194,
+    "lon": -48.8838217
+  },
+  {
+    "name": "Barra Grande",
+    "code": "2152",
+    "lat": -18.6816218,
+    "lon": -48.7945782
+  },
+  {
+    "name": "Barra Grande",
+    "code": "2153",
+    "lat": -18.6675602,
+    "lon": -48.859646
+  },
+  {
+    "name": "Barra Grande",
+    "code": "3074",
+    "lat": -18.66680765,
+    "lon": -48.83981394
+  },
+  {
+    "name": "Barra Grande",
+    "code": "1154",
+    "lat": -18.66654146,
+    "lon": -48.83987914
+  },
+  {
+    "name": "Barra Grande",
+    "code": "2002",
+    "lat": -18.6585559,
+    "lon": -48.8393264
+  },
+  {
+    "name": "Barra Grande (Retiro Velho)",
+    "code": "1169",
+    "lat": -18.68809321,
+    "lon": -48.88196432
+  },
+  {
+    "name": "Barreiro",
+    "code": "1556",
+    "lat": -18.68888697,
+    "lon": -48.5752159
+  },
+  {
+    "name": "Barreiro I",
+    "code": "2138",
+    "lat": -18.6986022,
+    "lon": -48.583666
+  },
+  {
+    "name": "Barreiro II",
+    "code": "2139",
+    "lat": -18.6939469,
+    "lon": -48.5774292
+  },
+  {
+    "name": "Barrinha",
+    "code": "1149",
+    "lat": -18.521949,
+    "lon": -48.63798746
+  },
+  {
+    "name": "Bebedouro",
+    "code": "2105",
+    "lat": -18.7184033,
+    "lon": -48.8879867
+  },
+  {
+    "name": "Bebedouro - Poupa",
+    "code": "1076",
+    "lat": -18.761676,
+    "lon": -48.8926172
+  },
+  {
+    "name": "Bebedouro e Raiz",
+    "code": "2132",
+    "lat": -18.7363891,
+    "lon": -48.5685165
+  },
+  {
+    "name": "Bebedouro e Raiz",
+    "code": "2175",
+    "lat": -18.7274924,
+    "lon": -48.5667211
+  },
+  {
+    "name": "Bela Cruz",
+    "code": "2151",
+    "lat": -18.6987242,
+    "lon": -48.5183219
+  },
+  {
+    "name": "Bem-te-vi",
+    "code": "2167",
+    "lat": -18.6078252,
+    "lon": -48.7149242
+  },
+  {
+    "name": "Betel",
+    "code": "2083",
+    "lat": -18.6947447,
+    "lon": -48.6616829
+  },
+  {
+    "name": "Boa vista",
+    "code": "1109",
+    "lat": -18.9986936,
+    "lon": -48.4806785
+  },
+  {
+    "name": "Boa Vista",
+    "code": "1155",
+    "lat": -18.9938823,
+    "lon": -48.47836713
+  },
+  {
+    "name": "Boa Vista",
+    "code": "2032",
+    "lat": -18.4567077,
+    "lon": -48.6658506
+  },
+  {
+    "name": "Bonanza",
+    "code": "2192",
+    "lat": -18.69308987,
+    "lon": -48.80563265
+  },
+  {
+    "name": "Buriti Fechado",
+    "code": "2147",
+    "lat": -18.6529339,
+    "lon": -48.7057108
+  },
+  {
+    "name": "Buriti Fechado",
+    "code": "2166",
+    "lat": -18.632628,
+    "lon": -48.6979361
+  },
+  {
+    "name": "Buritizal",
+    "code": "2118",
+    "lat": -18.9163139,
+    "lon": -48.6410513
+  },
+  {
+    "name": "Buritizal",
+    "code": "1543",
+    "lat": -18.9163138,
+    "lon": -48.6410512
+  },
+  {
+    "name": "Cach. dos Costas",
+    "code": "1010",
+    "lat": -18.725273,
+    "lon": -48.6350301
+  },
+  {
+    "name": "Cach. dos Costas",
+    "code": "1029",
+    "lat": -18.718802,
+    "lon": -48.6497434
+  },
+  {
+    "name": "Cachoeira",
+    "code": "1116",
+    "lat": -18.7484065,
+    "lon": -48.8059153
+  },
+  {
+    "name": "Cachoeira",
+    "code": "1081",
+    "lat": -18.7438738,
+    "lon": -48.8099101
+  },
+  {
+    "name": "Cachoeira",
+    "code": "2178",
+    "lat": -18.7098826,
+    "lon": -48.7591279
+  },
+  {
+    "name": "Cachoeira e Morrinhos",
+    "code": "2102",
+    "lat": -18.6721568,
+    "lon": -48.6615688
+  },
+  {
+    "name": "Cachoeira e Morrinhos",
+    "code": "2073",
+    "lat": -19.0688954,
+    "lon": -48.8308453
+  },
+  {
+    "name": "Cachoeira e Morrinhos",
+    "code": "2226",
+    "lat": -18.66784945,
+    "lon": -48.65649744
+  },
+  {
+    "name": "Cachoeira e Morrinhos",
+    "code": "2201",
+    "lat": -18.62744187,
+    "lon": -48.67813502
+  },
+  {
+    "name": "Cajuru",
+    "code": "2097",
+    "lat": -18.7119227,
+    "lon": -48.5471574
+  },
+  {
+    "name": "Cambraia",
+    "code": "2114",
+    "lat": -18.7410871,
+    "lon": -48.8677612
+  },
+  {
+    "name": "Cambraia",
+    "code": "1578",
+    "lat": -18.74623663,
+    "lon": -48.87422808
+  },
+  {
+    "name": "Campo Alegre",
+    "code": "1104",
+    "lat": -19.0158454,
+    "lon": -48.5554083
+  },
+  {
+    "name": "Campos da Tereza",
+    "code": "2161",
+    "lat": -18.9384917,
+    "lon": -48.5028431
+  },
+  {
+    "name": "Campos da Tereza",
+    "code": "1548",
+    "lat": -18.9378466,
+    "lon": -48.4942365
+  },
+  {
+    "name": "Campos da Tereza",
+    "code": "2215",
+    "lat": -18.93107548,
+    "lon": -48.49400182
+  },
+  {
+    "name": "Campos da Tereza",
+    "code": "1568",
+    "lat": -18.93107548,
+    "lon": -48.49400182
+  },
+  {
+    "name": "Canaa",
+    "code": "1095",
+    "lat": -18.8549929,
+    "lon": -48.6597335
+  },
+  {
+    "name": "Capão (JLA)",
+    "code": "2099",
+    "lat": -18.6942779,
+    "lon": -48.6702557
+  },
+  {
+    "name": "Capão Comprido",
+    "code": "2149",
+    "lat": -18.7946213,
+    "lon": -48.5593784
+  },
+  {
+    "name": "Capão Danta",
+    "code": "2089",
+    "lat": -18.7117483,
+    "lon": -48.6482642
+  },
+  {
+    "name": "Capão D'Anta",
+    "code": "1025",
+    "lat": -18.7153265,
+    "lon": -48.640222
+  },
+  {
+    "name": "Capão D'Anta",
+    "code": "1079",
+    "lat": -18.7092761,
+    "lon": -48.6664286
+  },
+  {
+    "name": "Capão Dantas",
+    "code": "2098",
+    "lat": -18.719627,
+    "lon": -48.6436737
+  },
+  {
+    "name": "Capão Dantas",
+    "code": "1011",
+    "lat": -18.6921159,
+    "lon": -48.6534318
+  },
+  {
+    "name": "Capao Dantas II",
+    "code": "1012",
+    "lat": -18.7227338,
+    "lon": -48.6435184
+  },
+  {
+    "name": "Carro Velho",
+    "code": "1093",
+    "lat": -18.6328161,
+    "lon": -48.8173617
+  },
+  {
+    "name": "Cascavel",
+    "code": "1538",
+    "lat": -18.59950306,
+    "lon": -48.64233445
+  },
+  {
+    "name": "Cascavel",
+    "code": "1158",
+    "lat": -18.59932178,
+    "lon": -48.64237316
+  },
+  {
+    "name": "Cascavel",
+    "code": "2101",
+    "lat": -18.5992181,
+    "lon": -48.6423696
+  },
+  {
+    "name": "Cedro",
+    "code": "1031",
+    "lat": -18.8821851,
+    "lon": -48.5426669
+  },
+  {
+    "name": "Cedro",
+    "code": "1557",
+    "lat": -18.8821495,
+    "lon": -48.5426508
+  },
+  {
+    "name": "Central",
+    "code": "1094",
+    "lat": -19.0214271,
+    "lon": -48.549532
+  },
+  {
+    "name": "Chamá",
+    "code": "2135",
+    "lat": -18.9710654,
+    "lon": -48.6565237
+  },
+  {
+    "name": "Chapadão",
+    "code": "1547",
+    "lat": -19.0524532,
+    "lon": -48.7879998
+  },
+  {
+    "name": "Chapadão",
+    "code": "2143",
+    "lat": -19.0470604,
+    "lon": -48.801683
+  },
+  {
+    "name": "Confusão",
+    "code": "1146",
+    "lat": -18.42066497,
+    "lon": -48.77411328
+  },
+  {
+    "name": "Confusão",
+    "code": "1144",
+    "lat": -18.42052444,
+    "lon": -48.77781359
+  },
+  {
+    "name": "Confusão",
+    "code": "1147",
+    "lat": -18.41703635,
+    "lon": -48.77441241
+  },
+  {
+    "name": "Confusão",
+    "code": "1161",
+    "lat": -18.39674874,
+    "lon": -48.76842743
+  },
+  {
+    "name": "Confusão",
+    "code": "2200",
+    "lat": -18.39673905,
+    "lon": -48.76844567
+  },
+  {
+    "name": "Confusão",
+    "code": "1141",
+    "lat": -18.37874906,
+    "lon": -48.73849396
+  },
+  {
+    "name": "Córrego da Cruz",
+    "code": "2218",
+    "lat": -18.67974774,
+    "lon": -48.61828838
+  },
+  {
+    "name": "Córrego da Cruz",
+    "code": "2159",
+    "lat": -18.6466794,
+    "lon": -48.5833426
+  },
+  {
+    "name": "Córrego das Posse",
+    "code": "2155",
+    "lat": -18.7936445,
+    "lon": -48.9084225
+  },
+  {
+    "name": "Da Cruz",
+    "code": "2095",
+    "lat": -18.6825337,
+    "lon": -48.5787969
+  },
+  {
+    "name": "Descarga",
+    "code": "1148",
+    "lat": -18.53689584,
+    "lon": -48.63286324
+  },
+  {
+    "name": "Divisa",
+    "code": "2120",
+    "lat": -18.7778324,
+    "lon": -48.5683535
+  },
+  {
+    "name": "Dois Irmãos",
+    "code": "1027",
+    "lat": -18.8113108,
+    "lon": -48.8416828
+  },
+  {
+    "name": "Dois Irmãos",
+    "code": "1041",
+    "lat": -18.6703253,
+    "lon": -48.9014144
+  },
+  {
+    "name": "Douradinho",
+    "code": "1139",
+    "lat": -19.06129333,
+    "lon": -48.84948949
+  },
+  {
+    "name": "Douradinho",
+    "code": "1119",
+    "lat": -18.9950315,
+    "lon": -48.8436595
+  },
+  {
+    "name": "Eldorado",
+    "code": "2039",
+    "lat": -18.911783,
+    "lon": -48.6870668
+  },
+  {
+    "name": "Esperança",
+    "code": "2174",
+    "lat": -19.0718408,
+    "lon": -48.8267251
+  },
+  {
+    "name": "Esperança",
+    "code": "1553",
+    "lat": -19.0718353,
+    "lon": -48.8267376
+  },
+  {
+    "name": "Esperança",
+    "code": "2134",
+    "lat": -18.7388903,
+    "lon": -48.6153348
+  },
+  {
+    "name": "Esperança / Karim",
+    "code": "1082",
+    "lat": -18.8356545,
+    "lon": -48.8416689
+  },
+  {
+    "name": "Estância Fenix",
+    "code": "2142",
+    "lat": -18.5907898,
+    "lon": -48.6721869
+  },
+  {
+    "name": "Estrela Guia",
+    "code": "2100",
+    "lat": -18.8546172,
+    "lon": -48.68247
+  },
+  {
+    "name": "Fanecos II",
+    "code": "1069",
+    "lat": -18.8319959,
+    "lon": -48.595835
+  },
+  {
+    "name": "Fartura",
+    "code": "2169",
+    "lat": -18.8009673,
+    "lon": -48.9245547
+  },
+  {
+    "name": "Floresta",
+    "code": "2148",
+    "lat": -18.7380158,
+    "lon": -48.5373646
+  },
+  {
+    "name": "Furninha",
+    "code": "1124",
+    "lat": -19.0490646,
+    "lon": -48.8139134
+  },
+  {
+    "name": "Gaia",
+    "code": "1546",
+    "lat": -18.7665366,
+    "lon": -48.7881404
+  },
+  {
+    "name": "Gaia",
+    "code": "2137",
+    "lat": -18.7568717,
+    "lon": -48.7649017
+  },
+  {
+    "name": "Gleba E",
+    "code": "3064",
+    "lat": -18.5148825,
+    "lon": -48.7241865
+  },
+  {
+    "name": "Gleba F",
+    "code": "3066",
+    "lat": -18.48136641,
+    "lon": -48.70859207
+  },
+  {
+    "name": "Gleba H",
+    "code": "3065",
+    "lat": -18.5205348,
+    "lon": -48.6890332
+  },
+  {
+    "name": "Goiabeira",
+    "code": "1050",
+    "lat": -18.6361789,
+    "lon": -48.8805681
+  },
+  {
+    "name": "Gralha Azul",
+    "code": "1537",
+    "lat": -18.8186333,
+    "lon": -48.54730493
+  },
+  {
+    "name": "Gralha Azul",
+    "code": "2091",
+    "lat": -18.8185871,
+    "lon": -48.5473121
+  },
+  {
+    "name": "Grama I",
+    "code": "1055",
+    "lat": -18.4691157,
+    "lon": -48.683737
+  },
+  {
+    "name": "Grama II",
+    "code": "1056",
+    "lat": -18.4589761,
+    "lon": -48.7314628
+  },
+  {
+    "name": "Grota do Tatu",
+    "code": "2188",
+    "lat": -19.0751661,
+    "lon": -48.8080659
+  },
+  {
+    "name": "Inhame",
+    "code": "2157",
+    "lat": -18.7014818,
+    "lon": -48.5946975
+  },
+  {
+    "name": "Jamaica",
+    "code": "1003",
+    "lat": -18.8843771,
+    "lon": -48.6394046
+  },
+  {
+    "name": "Jandaia",
+    "code": "2122",
+    "lat": -18.7484616,
+    "lon": -48.6520847
+  },
+  {
+    "name": "Jaú",
+    "code": "1134",
+    "lat": -19.07904462,
+    "lon": -48.86733784
+  },
+  {
+    "name": "João de Barro",
+    "code": "2125",
+    "lat": -18.8849756,
+    "lon": -48.5820309
+  },
+  {
+    "name": "Kwt ll",
+    "code": "1143",
+    "lat": -18.95598325,
+    "lon": -48.81389853
+  },
+  {
+    "name": "Limeira",
+    "code": "2111",
+    "lat": -18.7256573,
+    "lon": -48.5333198
+  },
+  {
+    "name": "M A",
+    "code": "2113",
+    "lat": -18.7235323,
+    "lon": -48.7087336
+  },
+  {
+    "name": "Majuario II",
+    "code": "2093",
+    "lat": -18.7731803,
+    "lon": -48.5764673
+  },
+  {
+    "name": "Mantiqueira",
+    "code": "1088",
+    "lat": -18.7930947,
+    "lon": -48.6476251
+  },
+  {
+    "name": "Maranhão / Maranh",
+    "code": "2136",
+    "lat": -18.9310866,
+    "lon": -48.7194127
+  },
+  {
+    "name": "Mateira",
+    "code": "1137",
+    "lat": -18.43857781,
+    "lon": -48.70127394
+  },
+  {
+    "name": "Matinha",
+    "code": "2224",
+    "lat": -18.77217186,
+    "lon": -48.55485407
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "1002",
+    "lat": -18.8288544,
+    "lon": -48.5728312
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2063",
+    "lat": -18.7749067,
+    "lon": -48.5911424
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2007",
+    "lat": -18.7578383,
+    "lon": -48.6034056
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2086",
+    "lat": -18.7388045,
+    "lon": -48.6153763
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2010",
+    "lat": -18.7207496,
+    "lon": -48.6311749
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2082",
+    "lat": -18.7141916,
+    "lon": -48.613091
+  },
+  {
+    "name": "Mato Grosso",
+    "code": "2127",
+    "lat": -18.6958656,
+    "lon": -48.5714548
+  },
+  {
+    "name": "Mato Grosso (Boa Vista)",
+    "code": "2204",
+    "lat": -18.68930617,
+    "lon": -48.61097742
+  },
+  {
+    "name": "Mato Grosso (Gaia)",
+    "code": "2186",
+    "lat": -18.642614,
+    "lon": -48.59511444
+  },
+  {
+    "name": "Mato Grosso Buracão",
+    "code": "2234",
+    "lat": -18.70889044,
+    "lon": -48.63057442
+  },
+  {
+    "name": "Mato Grosso Córrego da Cruz",
+    "code": "2185",
+    "lat": -18.65400613,
+    "lon": -48.61657637
+  },
+  {
+    "name": "Mato Grosso e Cachoeira e Morrinhos",
+    "code": "2217",
+    "lat": -18.71222033,
+    "lon": -48.63522276
+  },
+  {
+    "name": "Mato Grosso II",
+    "code": "2087",
+    "lat": -18.72114,
+    "lon": -48.6074724
+  },
+  {
+    "name": "Moliana",
+    "code": "2171",
+    "lat": -18.6668582,
+    "lon": -48.6330001
+  },
+  {
+    "name": "Morada dos Anjos",
+    "code": "2107",
+    "lat": -18.8299466,
+    "lon": -48.5012372
+  },
+  {
+    "name": "Nossa Senhora Aparecida",
+    "code": "2208",
+    "lat": -18.92930044,
+    "lon": -48.70658652
+  },
+  {
+    "name": "Nova",
+    "code": "1072",
+    "lat": -18.7152662,
+    "lon": -48.9000575
+  },
+  {
+    "name": "Nova Era",
+    "code": "1099",
+    "lat": -18.7059508,
+    "lon": -48.8565439
+  },
+  {
+    "name": "Nova Era",
+    "code": "1151",
+    "lat": -18.705922,
+    "lon": -48.85664578
+  },
+  {
+    "name": "Nova Esperança",
+    "code": "2189",
+    "lat": -19.0802777,
+    "lon": -48.8236111
+  },
+  {
+    "name": "Nova Esperança",
+    "code": "1036",
+    "lat": -18.6824866,
+    "lon": -48.9028229
+  },
+  {
+    "name": "Novo Horizonte",
+    "code": "1015",
+    "lat": -18.7960078,
+    "lon": -48.7201228
+  },
+  {
+    "name": "Novo Horizonte",
+    "code": "1100",
+    "lat": -18.6654048,
+    "lon": -48.8914521
+  },
+  {
+    "name": "Novo Mundo",
+    "code": "2170",
+    "lat": -18.8135314,
+    "lon": -48.9373467
+  },
+  {
+    "name": "Pachola",
+    "code": "2112",
+    "lat": -18.7664752,
+    "lon": -48.5517859
+  },
+  {
+    "name": "Palma Da Babilônia",
+    "code": "1087",
+    "lat": -18.9755628,
+    "lon": -48.5023444
+  },
+  {
+    "name": "Palma Da Babilônia",
+    "code": "1101",
+    "lat": -18.9569222,
+    "lon": -48.5133864
+  },
+  {
+    "name": "Palma Da Babilônia",
+    "code": "1016",
+    "lat": -18.9247311,
+    "lon": -48.4935474
+  },
+  {
+    "name": "Palma Da Babilônia",
+    "code": "1133",
+    "lat": -18.90903059,
+    "lon": -48.57173053
+  },
+  {
+    "name": "Panorama",
+    "code": "2210",
+    "lat": -18.63414766,
+    "lon": -48.78591451
+  },
+  {
+    "name": "Pântano",
+    "code": "1162",
+    "lat": -18.64943237,
+    "lon": -48.96583662
+  },
+  {
+    "name": "Pântano",
+    "code": "1077",
+    "lat": -18.6112458,
+    "lon": -48.9113422
+  },
+  {
+    "name": "Pecuaria",
+    "code": "2177",
+    "lat": -18.53264013,
+    "lon": -48.6388993
+  },
+  {
+    "name": "Piatã",
+    "code": "2213",
+    "lat": -18.80421111,
+    "lon": -48.76269154
+  },
+  {
+    "name": "PIATÃ",
+    "code": "1566",
+    "lat": -18.80417029,
+    "lon": -48.76284186
+  },
+  {
+    "name": "Piedade",
+    "code": "1132",
+    "lat": -18.6942984,
+    "lon": -48.8772765
+  },
+  {
+    "name": "Pirapitinga",
+    "code": "1105",
+    "lat": -18.8291864,
+    "lon": -49.2061841
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "1571",
+    "lat": -18.79498352,
+    "lon": -48.69997957
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "1573",
+    "lat": -18.78346514,
+    "lon": -48.71875822
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "2233",
+    "lat": -18.78345527,
+    "lon": -48.71876736
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "1049",
+    "lat": -18.8228804,
+    "lon": -48.5958159
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "1073",
+    "lat": -18.812357,
+    "lon": -48.6823653
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "2106",
+    "lat": -18.7950672,
+    "lon": -48.7000794
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "2009",
+    "lat": -18.7779907,
+    "lon": -48.6550757
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "1006",
+    "lat": -18.7582505,
+    "lon": -48.6332549
+  },
+  {
+    "name": "Pouso Alegre",
+    "code": "2085",
+    "lat": -18.7512208,
+    "lon": -48.6525482
+  },
+  {
+    "name": "Pouso Alegre (Ilias)",
+    "code": "1092",
+    "lat": -18.8132793,
+    "lon": -48.6541134
+  },
+  {
+    "name": "Pouso Alegre (Ilias)",
+    "code": "1091",
+    "lat": -18.8072015,
+    "lon": -48.6511067
+  },
+  {
+    "name": "Primavera",
+    "code": "1103",
+    "lat": -19.047585,
+    "lon": -48.6318105
+  },
+  {
+    "name": "Primavera",
+    "code": "1028",
+    "lat": -18.9391555,
+    "lon": -48.6279395
+  },
+  {
+    "name": "Primavera",
+    "code": "1019",
+    "lat": -18.9292287,
+    "lon": -48.5803691
+  },
+  {
+    "name": "Primavera",
+    "code": "2212",
+    "lat": -18.92915638,
+    "lon": -48.58034369
+  },
+  {
+    "name": "Primavera",
+    "code": "1023",
+    "lat": -18.839525,
+    "lon": -48.5445654
+  },
+  {
+    "name": "Primavera",
+    "code": "1005",
+    "lat": -18.7677218,
+    "lon": -48.5957371
+  },
+  {
+    "name": "Quebra Pé",
+    "code": "1038",
+    "lat": -18.6618535,
+    "lon": -48.8935327
+  },
+  {
+    "name": "Rancho Alegre",
+    "code": "1059",
+    "lat": -18.6478038,
+    "lon": -48.8867189
+  },
+  {
+    "name": "Rancho Velho",
+    "code": "1159",
+    "lat": -18.60711085,
+    "lon": -48.60959122
+  },
+  {
+    "name": "Rancho Velho",
+    "code": "2116",
+    "lat": -18.6070639,
+    "lon": -48.6096124
+  },
+  {
+    "name": "Rancho Velho",
+    "code": "1572",
+    "lat": -18.60297721,
+    "lon": -48.62649623
+  },
+  {
+    "name": "Recanto",
+    "code": "2133",
+    "lat": -18.8243913,
+    "lon": -48.6493177
+  },
+  {
+    "name": "Retiro Velho",
+    "code": "2216",
+    "lat": -18.68807289,
+    "lon": -48.8819965
+  },
+  {
+    "name": "Ribeiro",
+    "code": "2181",
+    "lat": -18.892039,
+    "lon": -49.04407259
+  },
+  {
+    "name": "Rio Bonito",
+    "code": "2021",
+    "lat": -18.6223425,
+    "lon": -48.6470037
+  },
+  {
+    "name": "Rio Bonito",
+    "code": "2140",
+    "lat": -18.6096842,
+    "lon": -48.6241354
+  },
+  {
+    "name": "Rio Bonito",
+    "code": "1152",
+    "lat": -18.60123329,
+    "lon": -48.94064906
+  },
+  {
+    "name": "Rio Bonito (Mato Grosso)",
+    "code": "2128",
+    "lat": -18.6291196,
+    "lon": -48.6402611
+  },
+  {
+    "name": "Rio das Pedras",
+    "code": "1114",
+    "lat": -18.9341856,
+    "lon": -48.4294258
+  },
+  {
+    "name": "Rio das Pedras",
+    "code": "1561",
+    "lat": -18.79781564,
+    "lon": -48.47776047
+  },
+  {
+    "name": "Rio das Pedras",
+    "code": "2202",
+    "lat": -18.79778605,
+    "lon": -48.47786178
+  },
+  {
+    "name": "Rio Verde",
+    "code": "2146",
+    "lat": -18.8893195,
+    "lon": -48.6155633
+  },
+  {
+    "name": "Rio Verde",
+    "code": "1174",
+    "lat": -18.88903045,
+    "lon": -48.6155823
+  },
+  {
+    "name": "Sabina",
+    "code": "1168",
+    "lat": -18.65411988,
+    "lon": -48.96477476
+  },
+  {
+    "name": "Sabina",
+    "code": "2184",
+    "lat": -18.6541168,
+    "lon": -48.964695
+  },
+  {
+    "name": "Saci II",
+    "code": "1001",
+    "lat": -18.761383,
+    "lon": -48.620646
+  },
+  {
+    "name": "Samambaia",
+    "code": "1026",
+    "lat": -18.8127087,
+    "lon": -48.60344
+  },
+  {
+    "name": "Samambaia",
+    "code": "1098",
+    "lat": -18.7878299,
+    "lon": -48.5871565
+  },
+  {
+    "name": "Samambaia",
+    "code": "1065",
+    "lat": -18.7812097,
+    "lon": -48.5898877
+  },
+  {
+    "name": "Santa Barbara",
+    "code": "1045",
+    "lat": -18.641313,
+    "lon": -48.9186034
+  },
+  {
+    "name": "Santa Fé",
+    "code": "1164",
+    "lat": -18.70798494,
+    "lon": -48.93926736
+  },
+  {
+    "name": "Santa Fé",
+    "code": "2196",
+    "lat": -18.70796125,
+    "lon": -48.93924965
+  },
+  {
+    "name": "Santa Fé",
+    "code": "1569",
+    "lat": -18.70794625,
+    "lon": -48.93923723
+  },
+  {
+    "name": "Santa Genoveva",
+    "code": "1085",
+    "lat": -18.7613176,
+    "lon": -48.8980704
+  },
+  {
+    "name": "Santa Isabel",
+    "code": "2203",
+    "lat": -18.63484961,
+    "lon": -48.66899768
+  },
+  {
+    "name": "Santa Isabel",
+    "code": "1565",
+    "lat": -18.63483548,
+    "lon": -48.66904004
+  },
+  {
+    "name": "Santa Lucia",
+    "code": "1075",
+    "lat": -18.8165947,
+    "lon": -48.5989021
+  },
+  {
+    "name": "Santa Lucia",
+    "code": "1136",
+    "lat": -18.4258027,
+    "lon": -48.69400587
+  },
+  {
+    "name": "Santa Maria",
+    "code": "2121",
+    "lat": -18.7100729,
+    "lon": -48.7372912
+  },
+  {
+    "name": "Santa Maria",
+    "code": "1054",
+    "lat": -18.6670435,
+    "lon": -48.8323541
+  },
+  {
+    "name": "Santa Marina",
+    "code": "2096",
+    "lat": -18.8105297,
+    "lon": -48.6156814
+  },
+  {
+    "name": "Santa Monica",
+    "code": "1150",
+    "lat": -18.59254777,
+    "lon": -48.81165332
+  },
+  {
+    "name": "Santa Rita de Cás",
+    "code": "1113",
+    "lat": -18.8497727,
+    "lon": -48.7687675
+  },
+  {
+    "name": "Santa Rosa",
+    "code": "1574",
+    "lat": -18.70053988,
+    "lon": -48.94065748
+  },
+  {
+    "name": "Santa Rosa I",
+    "code": "1033",
+    "lat": -18.6264461,
+    "lon": -48.8819424
+  },
+  {
+    "name": "Santana da Água B",
+    "code": "1555",
+    "lat": -19.0574257,
+    "lon": -48.5817562
+  },
+  {
+    "name": "Santana da Água B",
+    "code": "2158",
+    "lat": -19.0512842,
+    "lon": -48.5908492
+  },
+  {
+    "name": "Santana da Água Boa",
+    "code": "1167",
+    "lat": -19.05142228,
+    "lon": -48.59107213
+  },
+  {
+    "name": "Santana de Minas",
+    "code": "1032",
+    "lat": -18.599733,
+    "lon": -48.7943547
+  },
+  {
+    "name": "Santo Antonio",
+    "code": "1111",
+    "lat": -19.0214819,
+    "lon": -48.5902635
+  },
+  {
+    "name": "Santo Antonio",
+    "code": "1089",
+    "lat": -18.8141865,
+    "lon": -48.6488808
+  },
+  {
+    "name": "Santo Antonio",
+    "code": "1037",
+    "lat": -18.660982,
+    "lon": -48.9283203
+  },
+  {
+    "name": "Santo Expedito",
+    "code": "2094",
+    "lat": -18.7211587,
+    "lon": -48.7081979
+  },
+  {
+    "name": "São João",
+    "code": "2156",
+    "lat": -18.7312013,
+    "lon": -48.5249597
+  },
+  {
+    "name": "São José",
+    "code": "2081",
+    "lat": -18.7529639,
+    "lon": -48.5645732
+  },
+  {
+    "name": "São José",
+    "code": "2012",
+    "lat": -18.740652,
+    "lon": -48.5634258
+  },
+  {
+    "name": "São José",
+    "code": "1096",
+    "lat": -18.7024596,
+    "lon": -48.7586554
+  },
+  {
+    "name": "São José",
+    "code": "1030",
+    "lat": -18.6016753,
+    "lon": -48.8243916
+  },
+  {
+    "name": "São José do Paranaíba",
+    "code": "1022",
+    "lat": -18.5853877,
+    "lon": -48.8167726
+  },
+  {
+    "name": "São José do Paranaíba",
+    "code": "3071",
+    "lat": -18.51861671,
+    "lon": -49.01459725
+  },
+  {
+    "name": "São José do Paranaíba",
+    "code": "3185",
+    "lat": -18.42477023,
+    "lon": -48.99232232
+  },
+  {
+    "name": "São José do Paranaíba - Boqueirão",
+    "code": "1563",
+    "lat": -18.43878958,
+    "lon": -48.95383683
+  },
+  {
+    "name": "São José do Paranaíba - Capoeirão",
+    "code": "2183",
+    "lat": -18.4247187,
+    "lon": -48.9923983
+  },
+  {
+    "name": "São Judas Tadeu",
+    "code": "1123",
+    "lat": -18.9622816,
+    "lon": -48.5217172
+  },
+  {
+    "name": "São Sebastião",
+    "code": "2180",
+    "lat": -18.8831711,
+    "lon": -48.9887068
+  },
+  {
+    "name": "Sitio Marcinha",
+    "code": "2160",
+    "lat": -18.62087339,
+    "lon": -48.6003383
+  },
+  {
+    "name": "SRE",
+    "code": "2090",
+    "lat": -18.8419363,
+    "lon": -48.6172176
+  },
+  {
+    "name": "Talismâ",
+    "code": "2168",
+    "lat": -18.7626416,
+    "lon": -48.8882816
+  },
+  {
+    "name": "Talismâ",
+    "code": "2123",
+    "lat": -18.7042519,
+    "lon": -48.5933637
+  },
+  {
+    "name": "Tamboril",
+    "code": "1048",
+    "lat": -18.9569239,
+    "lon": -48.5937824
+  },
+  {
+    "name": "Timbaúba",
+    "code": "1084",
+    "lat": -18.8128424,
+    "lon": -48.8157805
+  },
+  {
+    "name": "Triangulo I e II",
+    "code": "2176",
+    "lat": -18.8236101,
+    "lon": -48.6436349
+  },
+  {
+    "name": "Triangulo II",
+    "code": "2022",
+    "lat": -18.8235614,
+    "lon": -48.643558
+  },
+  {
+    "name": "Triangulo III",
+    "code": "2109",
+    "lat": -18.7675841,
+    "lon": -48.8588798
+  },
+  {
+    "name": "Triangulo III",
+    "code": "1541",
+    "lat": -18.7674375,
+    "lon": -48.8587335
+  },
+  {
+    "name": "Tufubarina",
+    "code": "1083",
+    "lat": -18.784895,
+    "lon": -48.8228149
+  },
+  {
+    "name": "Vazante Gleba D",
+    "code": "3069",
+    "lat": -18.46971974,
+    "lon": -48.73750034
+  },
+  {
+    "name": "Vazante Gleba G",
+    "code": "3070",
+    "lat": -18.48006157,
+    "lon": -48.7047101
+  },
+  {
+    "name": "ABASTECIMENTO BIOGÁS",
+    "code": "0",
+    "lat": -18.75262002,
+    "lon": -48.61149805
+  },
+  {
+    "name": "Água Branca",
+    "code": "1117",
+    "lat": -18.5544473,
+    "lon": -48.68888834
+  },
+  {
+    "name": "Água Branca",
+    "code": "1118",
+    "lat": -18.554353,
+    "lon": -48.6818599
+  },
+  {
+    "name": "Águas Cristalinas",
+    "code": "1165",
+    "lat": -18.9566859,
+    "lon": -48.60691447
+  },
+  {
+    "name": "Alvorada",
+    "code": "3073",
+    "lat": -18.72336563,
+    "lon": -48.6553636
+  },
+  {
+    "name": "Andaluzia",
+    "code": "1534",
+    "lat": -18.8398426,
+    "lon": -48.5521123
+  },
+  {
+    "name": "Babilônia",
+    "code": "2194",
+    "lat": -18.97473429,
+    "lon": -48.74826994
+  },
+  {
+    "name": "Babilônia",
+    "code": "1142",
+    "lat": -18.97310217,
+    "lon": -48.81405529
+  },
+  {
+    "name": "Babilônia",
+    "code": "1128",
+    "lat": -18.96463114,
+    "lon": -48.80727411
+  },
+  {
+    "name": "Babilônia",
+    "code": "2197",
+    "lat": -18.95646178,
+    "lon": -48.69563415
+  },
+  {
+    "name": "Barra Grande",
+    "code": "1173",
+    "lat": -18.69706771,
+    "lon": -48.88372155
+  },
+  {
+    "name": "Barra Grande",
+    "code": "1166",
+    "lat": -18.66781154,
+    "lon": -48.85940577
+  },
+  {
+    "name": "Barra Grande",
+    "code": "2220",
+    "lat": -18.66781154,
+    "lon": -48.85940577
+  },
+  {
+    "name": "Barreiro",
+    "code": "2211",
+    "lat": -18.688849,
+    "lon": -48.57525501
+  },
+  {
+    "name": "Bioenergética Aroeira",
+    "code": "1000",
+    "lat": -18.7515726,
+    "lon": -48.6116844
+  },
+  {
+    "name": "Cachoeira do Piedade",
+    "code": "1097",
+    "lat": -18.7238879,
+    "lon": -48.8447878
+  },
+  {
+    "name": "Cachoeira dos Costas e Morrinhos",
+    "code": "1004",
+    "lat": -18.7200473,
+    "lon": -48.6381134
+  },
+  {
+    "name": "Cachoeira e Morrinhos",
+    "code": "2241",
+    "lat": -18.73140136,
+    "lon": -48.64206364
+  },
+  {
+    "name": "Cafe",
+    "code": "2103",
+    "lat": -18.853843,
+    "lon": -48.668835
+  },
+  {
+    "name": "Cafe",
+    "code": "1071",
+    "lat": -18.828612,
+    "lon": -48.6960861
+  },
+  {
+    "name": "Cafe",
+    "code": "1090",
+    "lat": -18.8177951,
+    "lon": -48.6579435
+  },
+  {
+    "name": "Canaã",
+    "code": "2219",
+    "lat": -18.65747042,
+    "lon": -48.65311392
+  },
+  {
+    "name": "Canapolis",
+    "code": "40",
+    "lat": -18.72322536,
+    "lon": -49.20184377
+  },
+  {
+    "name": "Canápolis",
+    "code": "37",
+    "lat": -18.72313,
+    "lon": -49.20117049
+  },
+  {
+    "name": "Canarinho",
+    "code": "2235",
+    "lat": -18.64102785,
+    "lon": -48.79484949
+  },
+  {
+    "name": "Cedro",
+    "code": "2187",
+    "lat": -18.882104,
+    "lon": -48.5426606
+  },
+  {
+    "name": "Cidade Tupaciguara",
+    "code": "5100",
+    "lat": -18.5983151,
+    "lon": -48.677482
+  },
+  {
+    "name": "Cidade Uberlândia",
+    "code": "5200",
+    "lat": -18.9047578,
+    "lon": -48.2916966
+  },
+  {
+    "name": "Confusão",
+    "code": "1145",
+    "lat": -18.41024587,
+    "lon": -48.77848685
+  },
+  {
+    "name": "Córrego da Areia",
+    "code": "1135",
+    "lat": -18.85379032,
+    "lon": -48.76395028
+  },
+  {
+    "name": "Estancia Rio D' Oeste IV",
+    "code": "1014",
+    "lat": -18.8107835,
+    "lon": -48.568037
+  },
+  {
+    "name": "Estância Roda D'agua",
+    "code": "1552",
+    "lat": -19.0686044,
+    "lon": -48.8308706
+  },
+  {
+    "name": "Estância Roda D'agua",
+    "code": "2173",
+    "lat": -19.0686426,
+    "lon": -48.8309573
+  },
+  {
+    "name": "Fartura",
+    "code": "1126",
+    "lat": -19.0577804,
+    "lon": -48.8556563
+  },
+  {
+    "name": "Flambyant",
+    "code": "2193",
+    "lat": -18.76461856,
+    "lon": -48.85057452
+  },
+  {
+    "name": "Gaia",
+    "code": "1080",
+    "lat": -18.75712937,
+    "lon": -48.76478222
+  },
+  {
+    "name": "Granja (Faz Córrego do Pavão)",
+    "code": "2191",
+    "lat": -18.97888096,
+    "lon": -48.72918582
+  },
+  {
+    "name": "Guarará",
+    "code": "2225",
+    "lat": -18.91413465,
+    "lon": -48.76905705
+  },
+  {
+    "name": "Lagoa",
+    "code": "2172",
+    "lat": -18.65128998,
+    "lon": -48.59956235
+  },
+  {
+    "name": "Majuario M.Grosso (Local Pecuarina) Gleba 2",
+    "code": "2006",
+    "lat": -18.7804766,
+    "lon": -48.581142
+  },
+  {
+    "name": "Materia",
+    "code": "2231",
+    "lat": -18.43891753,
+    "lon": -48.70125697
+  },
+  {
+    "name": "MT (Inhame) (Jose Dorfo)",
+    "code": "2190",
+    "lat": -18.71741702,
+    "lon": -48.59184231
+  },
+  {
+    "name": "Nossa Senhora da Aparecida",
+    "code": "1110",
+    "lat": -18.9753181,
+    "lon": -48.5165381
+  },
+  {
+    "name": "Nova Esperança e Bebedouro",
+    "code": "1070",
+    "lat": -18.7571782,
+    "lon": -48.8406123
+  },
+  {
+    "name": "Pântano",
+    "code": "2221",
+    "lat": -18.65244579,
+    "lon": -48.98025422
+  },
+  {
+    "name": "Pantâno (Briosa)",
+    "code": "2214",
+    "lat": -18.64958666,
+    "lon": -48.96576934
+  },
+  {
+    "name": "Pecuária",
+    "code": "1160",
+    "lat": -18.53259698,
+    "lon": -48.63887963
+  },
+  {
+    "name": "Samambaia Pouso Alegre",
+    "code": "2008",
+    "lat": -18.7426402,
+    "lon": -48.6213628
+  },
+  {
+    "name": "Santa Lúcia",
+    "code": "2230",
+    "lat": -18.42577915,
+    "lon": -48.69400082
+  },
+  {
+    "name": "Santa Rosa",
+    "code": "1172",
+    "lat": -18.70078293,
+    "lon": -48.94067543
+  },
+  {
+    "name": "Santa Rosa",
+    "code": "2223",
+    "lat": -18.70078293,
+    "lon": -48.94067543
+  },
+  {
+    "name": "Sant'Ana e Pindáibas",
+    "code": "1153",
+    "lat": -18.83573339,
+    "lon": -48.84767514
+  },
+  {
+    "name": "Santo Antonio do Paraiso",
+    "code": "1078",
+    "lat": -18.933587,
+    "lon": -48.609056
+  },
+  {
+    "name": "São Francisco",
+    "code": "2198",
+    "lat": -18.670165,
+    "lon": -48.6718997
+  },
+  {
+    "name": "São Jorge",
+    "code": "2222",
+    "lat": -18.90481234,
+    "lon": -48.56734562
+  },
+  {
+    "name": "São Jorge",
+    "code": "2165",
+    "lat": -18.90450321,
+    "lon": -48.56421488
+  },
+  {
+    "name": "São Jorge",
+    "code": "1551",
+    "lat": -18.9043793,
+    "lon": -48.5642986
+  },
+  {
+    "name": "São Jorge",
+    "code": "2163",
+    "lat": -18.9012553,
+    "lon": -48.5717091
+  },
+  {
+    "name": "São Jorge",
+    "code": "1549",
+    "lat": -18.9012519,
+    "lon": -48.5718402
+  },
+  {
+    "name": "São Jose da Samambaia",
+    "code": "2150",
+    "lat": -18.8094654,
+    "lon": -48.5758218
+  },
+  {
+    "name": "São José do Paranaiba",
+    "code": "1163",
+    "lat": -18.59484274,
+    "lon": -48.95882966
+  },
+  {
+    "name": "São José do Paranaíba - Boqueirão",
+    "code": "2206",
+    "lat": -18.43781069,
+    "lon": -48.94439287
+  },
+  {
+    "name": "São José do Paranaíba - Boqueirão",
+    "code": "2207",
+    "lat": -18.43781069,
+    "lon": -48.94439287
+  },
+  {
+    "name": "São José do Paranaíba - Capoeirão",
+    "code": "1562",
+    "lat": -18.42465814,
+    "lon": -48.99236827
+  },
+  {
+    "name": "São Pedro",
+    "code": "2229",
+    "lat": -18.87502832,
+    "lon": -48.51054297
+  },
+  {
+    "name": "São Pedro",
+    "code": "1579",
+    "lat": -18.87429648,
+    "lon": -48.50350707
+  },
+  {
+    "name": "Sitio Xororó",
+    "code": "1125",
+    "lat": -18.83517969,
+    "lon": -48.71922118
+  },
+  {
+    "name": "Tupaciguara",
+    "code": "1",
+    "lat": -18.6067458,
+    "lon": -48.6877216
+  },
+  {
+    "name": "Tupaciguara",
+    "code": "24",
+    "lat": -18.59651035,
+    "lon": -48.700937
+  },
+  {
+    "name": "UBERLANDIA",
+    "code": "3",
+    "lat": -18.9136,
+    "lon": -48.2665
+  },
+  {
+    "name": "Vazante Gleba A",
+    "code": "3067",
+    "lat": -18.50115912,
+    "lon": -48.7494554
+  },
+  {
+    "name": "Vento Verde",
+    "code": "1138",
+    "lat": -18.3937035,
+    "lon": -48.71107108
+  },
+  {
+    "name": "Vento Verde",
+    "code": "2232",
+    "lat": -18.39332134,
+    "lon": -48.71095474
+  },
+  {
+    "name": "Vertente Grande",
+    "code": "2209",
+    "lat": -18.86818807,
+    "lon": -48.65637936
+  },
+  {
+    "name": "Vizinho Briosa",
+    "code": "1171",
+    "lat": -18.6523103,
+    "lon": -48.98018326
+  },
+  {
+    "name": "Vizinho Retiro Velho",
+    "code": "1170",
+    "lat": -18.69940035,
+    "lon": -48.89128092
+  },
+  {
+    "name": "São José do Paranaiba - Borqueirão (Buriti)",
+    "code": "1564",
+    "lat": -18.42405357,
+    "lon": -48.9476768
+  }
+]

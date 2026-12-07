@@ -1,0 +1,9 @@
+V48 — PACOTE PREPARADO PARA GITHUB
+
+Consulte o README.md para instruções de configuração local e envio ao GitHub.
+
+ATENÇÃO:
+- O arquivo .env deve ser criado localmente a partir de .env.example.
+- Não envie .env, config_web.json ou config_web_os.json ao GitHub.
+- A cópia do repositório não reativa os antigos links AppDeploy.
+- O GitHub armazena o código; não executa o servidor Flask nem conecta ao Oracle.
