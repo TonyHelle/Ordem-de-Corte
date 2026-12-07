@@ -1,0 +1,286 @@
+ORDENS DE CORTE AROEIRA - V47 WEB
+PAINEL ORACLE + LOGIN + DASHBOARD + MAPA + ASSISTENTE ANALÍTICO + ATR/TAH
+
+1. Extraia o ZIP inteiro para uma pasta.
+2. Execute INSTALAR_DEPENDENCIAS.bat uma vez.
+3. Execute INICIAR.bat para abrir o painel em http://127.0.0.1:4285/.
+4. Na tela de acesso, informe seu usuário no formato primeiro.ultimo ou digite seu nome completo.
+5. Todos os dez usuários cadastrados entram com a senha inicial informada pelo administrador.
+
+USUÁRIOS CADASTRADOS
+- tony.helle — Tony Helle
+- dimenson.lima — Dimenson Lima
+- bianca.faria — Bianca Faria
+- jackson.santos — Jackson Santos
+- christian.silva — Christian Silva
+- lucas.melo — Lucas Melo
+- talamante.neto — Talamante Neto
+- tamires.dias — Tamires Dias
+- vitorio.marques — Vitorio Marques
+- arthur.costa — Arthur Costa
+
+MELHORIAS V36 - AJUSTE VISUAL DO DETALHAMENTO POR OC
+- Restauradas as colunas Distância média (km) e Último corte, como na V33.
+- Mantido o agrupamento Estimado / Realizado para Toneladas e TCH, com Variação (%) independente à direita.
+- Mantidos os demais recursos e cálculos da V34.
+
+MELHORIAS V34 - ORGANIZAÇÃO FINAL DO DETALHAMENTO POR OC
+- Cabeçalho agrupado em Toneladas (Estimado / Realizado) e TCH (Estimado / Realizado), com Variação (%) em coluna independente à direita do TCH.
+- Distância média e Último corte permanecem no detalhamento por OC.
+- Mantidos os valores de tonelada sem casas decimais, a variação única, a expansão de fazendas/talhões e a ordenação pelos cabeçalhos disponíveis.
+
+- Removida a variação duplicada das toneladas; permanece uma única variação ao lado do TCH, pois a área é a mesma nos dois cálculos e os percentuais são matematicamente iguais.
+- Toneladas estimada e realizada exibidas sem casas decimais na tabela por OC; os cálculos internos mantêm a precisão original.
+- Ao clicar no próprio número da OC, a linha se expande e mostra fazenda, setor, talhão, área, tonelada estimada e TCH estimado de cada detalhe.
+- Mantidas as 250 OCs por padrão, a ordenação pelos cabeçalhos e todos os demais recursos da V32.
+
+MELHORIAS V32 - COMPARATIVO ESTIMADO X REALIZADO
+- Descrição simplificada para “Comparação das mesmas OCs com movimentação dentro do período selecionado”.
+- Terminologia da área comparativa padronizada para Estimado x Realizado.
+- Tabela organizada em grupos: OC, área, toneladas estimada/realizada, TCH estimado/realizado e variação única.
+- Distância média calculada por OC com ponderação pela tonelagem de cada movimentação; resumo geral ponderado pela tonelagem realizada.
+- Tabela limitada às 250 OCs do resultado da ordenação; cabeçalhos permitem ordenar por OC, toneladas, área, TCH e variação.
+
+MELHORIAS V30 - AJUSTE DO FATOR DE CONVERSÃO DO REALIZADO
+- Fator de conversão ajustado para SUM(QT_LIQUIDO) / 1000.
+- O ajuste faz com que um total exibido anteriormente como 40.000.000 passe a 4.000.000, conforme exemplo validado pelo usuário.
+- O TCH realizado é recalculado usando a tonelada convertida e a área da OC.
+
+MELHORIAS V29 - PRIMEIRO AJUSTE DE CONVERSÃO DO REALIZADO
+- A versão anterior dividia a soma de QT_LIQUIDO por 100; esse fator ainda deixava o total dez vezes acima do valor esperado.
+
+MELHORIAS V28 - ORÇADO X REALIZADO
+- Segunda consulta Oracle em PIMSCS.APT_CARGAS, filtrada pela DT_MOVIMENTO no período selecionado.
+- Relacionamento entre o realizado e as Ordens de Corte pelo NO_QUEIMA.
+- Cargas consolidadas por OC antes do relacionamento, evitando duplicar toneladas quando uma OC possui vários talhões.
+- Novo gráfico comparativo com alternância entre Toneladas (t) e TCH (t/ha).
+- TCH estimado = soma da tonelada estimada ÷ soma da área das OCs com movimentação.
+- TCH realizado = soma da tonelada líquida realizada ÷ a mesma área das OCs com movimentação.
+- Distância média das movimentações ponderada pela tonelagem por OC; data do último corte exibida no detalhamento.
+- Comparativo respeita o filtro de frente e as abas Visão geral / Em aberto / Encerradas.
+- Teste de conexão também verifica o acesso à tabela APT_CARGAS.
+
+MELHORIAS V27 - PORTA E NOVOS USUÁRIOS
+- Porta local alterada de 8768 para 4285.
+- Três novos usuários cadastrados: Tamires Dias, Vitorio Marques e Arthur Costa.
+- Os novos usuários utilizam o mesmo padrão de login e a mesma senha inicial dos demais.
+
+MELHORIAS V26 - SEGMENTAÇÃO DE DADOS POR FRENTE
+- Nova segmentação ao lado das abas Visão geral / Em aberto / Encerradas.
+- Opção inicial Todas as frentes e lista dinâmica das frentes existentes no período consultado.
+- Ao selecionar uma frente, KPIs, abas, gráficos, insights, tabelas, mapa, detalhamento, assistente e exportação Excel são filtrados em conjunto.
+- O filtro atua sobre os dados já carregados, sem executar uma nova consulta Oracle a cada seleção.
+
+MELHORIAS V26 - ASSISTENTE ANALÍTICO CORRIGIDO
+- A IA avalia primeiro perguntas de ranking e contagem, sem pedir código quando a intenção é consultar o maior/menor resultado geral.
+- Reconhece variações como "Qual OC teve a maior área?", "Qual a fazenda com maior área?" e "Quantas frentes tem?".
+- Para área por OC, soma os detalhes da mesma OC antes de comparar as ordens.
+- A contagem de frentes e fazendas considera códigos distintos no período e na aba selecionada.
+- Mantém consultas de TCH médio por frente/fazenda, maior TCH por OC, área, estimativa, OCs abertas/encerradas e primeira/última OC.
+- O texto de ajuda agora mostra mais exemplos de perguntas que o assistente entende.
+
+MELHORIAS V24 - MAPA MAIS CLARO E FILTRO POR CÓDIGO
+- Cores do mapa ajustadas: fazendas próprias em verde-limão claro e terceiros em verde-escuro, com legenda explícita.
+- Busca do mapa limitada ao código da fazenda; não pesquisa por nome nem por número de OC.
+- Campo de busca do mapa configurado para entrada numérica.
+- A Análise inteligente continua dinâmica: a quantidade de cartões varia conforme os dados e os indicadores disponíveis no período selecionado.
+
+MELHORIAS V23 - LOGIN SEM PREENCHIMENTO AUTOMÁTICO
+- Campos de e-mail/usuário e senha começam vazios.
+- Preenchimento automático do navegador desativado no formulário; os campos são limpos ao abrir a tela de acesso.
+- Cada colaborador deve digitar seu próprio usuário e senha antes de entrar.
+
+MELHORIAS V22 - IDENTIFICAÇÃO E CONTATO
+- Identificação do responsável exibida na tela de login e no cabeçalho do dashboard.
+- Rodapé atualizado com Tony Helle e atalho de conversa pelo Microsoft Teams.
+- Rótulo do campo de acesso simplificado para “E-mail / Usuário”.
+
+MELHORIAS V21 - LOGIN E IDENTIDADE VISUAL
+- Nome do sistema simplificado para “Ordens de Corte”.
+- Tela de login verde com acesso individual para os sete colaboradores autorizados.
+- Usuário aceito no formato primeiro.ultimo ou nome completo; também aceita e-mail usando o mesmo identificador antes do @.
+- Senha validada no servidor por hash PBKDF2; sessão assinada, com duração de até 12 horas.
+- APIs de consulta, exportação, teste Oracle e cadastro do mapa exigem autenticação.
+- Limite de tentativas inválidas de login por endereço de origem.
+
+IMPORTANTE SOBRE A SENHA
+- A senha inicial é a mesma para todos os usuários e deve ser tratada como temporária. Como é compartilhada, o login identifica o usuário informado, mas não garante por si só que a pessoa seja realmente dona da conta. Para uso definitivo, implemente uma senha individual para cada colaborador; o painel ainda não possui cadastro ou troca de senhas individuais.
+
+MELHORIAS V20 - ASSISTENTE
+- Corrigido o filtro por frente/fazenda/OC antes de calcular médias e totais.
+- TCH médio da frente ou fazenda usa somente os detalhes daquele recorte.
+- Área total, estimativa e quantidade de OCs podem ser consultadas por frente, fazenda ou OC.
+- Quantidade de Ordens de Corte conta números distintos de NO_QUEIMA, sem confundir detalhes com OCs.
+- Perguntas sobre primeira/última OC usam a data de abertura dentro do recorte informado.
+- Respostas curtas, sem repetir contagem de detalhes e período quando não são necessários.
+- Tratamento de saudações e agradecimentos.
+- Quatro sugestões de perguntas frequentes no chat.
+- Rankings de maior/menor TCH médio, área, estimativa e quantidade de OCs por frente/fazenda.
+
+PERGUNTAS QUE O ASSISTENTE ENTENDE
+TCH E PRODUTIVIDADE
+- Qual o TCH médio geral?
+- Qual o TCH médio da frente 34?
+- Qual o TCH médio da fazenda 1026?
+- Qual frente/fazenda tem o maior TCH médio?
+- Qual OC teve o maior TCH?
+- Qual OC teve o menor TCH?
+
+ÁREA E ESTIMATIVA
+- Qual OC teve a maior área?
+- Qual OC teve a menor área?
+- Qual a fazenda com a maior área?
+- Qual fazenda teve a menor área?
+- Qual frente tem a maior área?
+- Qual a área total da fazenda 1026 ou da frente 34?
+- Qual fazenda/frente/OC teve a maior estimativa?
+- Qual a estimativa total da OC 123?
+- Qual a área e estimativa total do período?
+
+CONTAGENS E SITUAÇÃO
+- Quantas frentes tem?
+- Quantas frentes próprias/terceirizadas tem?
+- Quantas fazendas tiveram registros?
+- Quantas OCs existem no período?
+- Quantas OCs estão em aberto/encerradas?
+- Quantas OCs teve a fazenda 1026 ou a frente 34?
+- Qual fazenda/frente teve mais OCs?
+- Qual a situação da OC 123?
+
+DATAS E CONSULTAS ESPECÍFICAS
+- Qual foi a primeira/última OC do período?
+- Qual foi a primeira/última OC da fazenda 1026?
+- Qual foi a data de abertura da OC 123?
+- Qual a área/TCH/estimativa da fazenda 1026, frente 34 ou OC 123?
+
+IMPORTANTE SOBRE O ASSISTENTE
+O assistente é analítico/local: interpreta perguntas frequentes e calcula as respostas diretamente sobre os registros carregados do Oracle. Não é uma conexão externa com GPT ou Claude. As respostas respeitam o período e a situação selecionados no painel.
+
+REQUISITOS
+- Windows 10/11 64 bits.
+- Python 3.13 (o instalador pode instalar se estiver ausente), internet na primeira instalação.
+- Driver Oracle ODBC e DSN controle_agr configurados no Windows.
+- Não abra index.html diretamente; use INICIAR.bat.
+
+A consulta original, o login, a porta 4285, o mapa e o restante do dashboard foram mantidos.
+
+COMO FUNCIONA O COMPARATIVO
+O estimado e o realizado são comparados para as mesmas OCs com movimentação dentro do período selecionado. A data usada para filtrar o realizado é DT_MOVIMENTO. Quando uma OC tem várias linhas na APT_CARGAS, a tonelada é somada por OC e a distância média é calculada como média ponderada pela QT_LIQUIDO, evitando somar distâncias de viagens diferentes. A área e a estimativa vêm de QUEIMA_DE e também são consolidadas por NO_QUEIMA. A data exibida na tabela é a última movimentação da OC no período.
+
+A aba SQL_CONSULTA.sql contém as duas consultas de referência.
+
+IMPORTANTE
+A conexão real com Oracle e a disponibilidade/permissão da tabela PIMSCS.APT_CARGAS devem ser confirmadas no computador onde o DSN controle_agr está configurado. O pacote foi validado localmente, mas não foi possível executar a consulta no Oracle da usina a partir deste ambiente.
+
+
+NOVIDADE V26 — FILTRO DE FRENTE
+No topo do painel, ao lado das abas Visão geral / Em aberto / Encerradas, use a segmentação Frente. A opção Todas as frentes mostra a operação completa. Ao selecionar uma frente, os indicadores, gráficos, insights, tabelas, mapa, detalhamento, assistente e exportação Excel passam a considerar somente a frente selecionada. A seleção é aplicada localmente sobre os dados da consulta, sem executar uma nova consulta Oracle.
+
+
+V32 - DISTÂNCIA E COMPARATIVO
+- Distância média por OC: SUM(QT_DISTANCIA * QT_LIQUIDO) / SUM(QT_LIQUIDO), por OC.
+- Distância média geral: média das distâncias médias por OC ponderada pela tonelagem realizada de cada OC.
+- Variação das toneladas: (tonelada realizada / tonelada estimada - 1) x 100.
+- Variação do TCH: (TCH realizado / TCH estimado - 1) x 100.
+- Gráfico simplificado sem selo de variação; os dois percentuais ficam alinhados nas respectivas colunas da tabela.
+
+
+V38 — ACOMPANHAMENTO OPERACIONAL DE OCs ABERTAS
+- Novo painel no final do dashboard para acompanhar OCs abertas no período de abertura selecionado.
+- Percentual concluído = tonelada realizada acumulada da OC até a data final selecionada ÷ tonelada estimada da OC × 100.
+- O painel identifica OCs prontas para conferência de encerramento (100% ou mais do estimado), próximas do fim (80% a 99,9%) e sem movimentação há 7 dias ou mais.
+- OCs sem nenhuma movimentação registrada mostram o tempo desde a abertura para ajudar a identificar ordens que ainda não receberam cana.
+- Os indicadores de alerta podem se sobrepor: uma OC pode estar acima de 100% e também sem movimentação recente.
+- Os filtros de frente existentes também filtram este painel. Os botões Todas abertas / Prontas para conferir / Próximas do fim / Sem movimentação filtram a lista.
+- Clicar no número da OC leva ao detalhamento principal daquela ordem.
+- O painel é indicativo; não encerra OCs automaticamente. A decisão de encerramento permanece com o responsável da operação.
+- Limiares iniciais: 80% para “próxima do fim” e 7 dias sem movimentação para alerta de inatividade.
+- No detalhamento expansível por OC, a tabela de fazendas/talhões ganhou mais espaço e rolagem própria; o cabeçalho e os indicadores da OC permanecem visíveis enquanto os talhões são percorridos.
+
+
+MELHORIAS V38 — ACOMPANHAMENTO OPERACIONAL DE OCs ABERTAS
+- Incluído painel no final do dashboard para acompanhar OCs ainda abertas.
+- O painel considera OCs com data de abertura dentro do período selecionado e calcula o realizado acumulado até a data final do filtro, mesmo quando a data inicial do filtro é posterior aos primeiros movimentos.
+- Percentual concluído = tonelada realizada acumulada ÷ tonelada estimada × 100. O saldo a colher é exibido como máximo entre estimado menos realizado e zero.
+- “Pronta para conferir encerramento”: 100% ou mais do estimado.
+- “Próxima de encerrar”: de 80% até menos de 100% do estimado.
+- “Sem movimentação”: 7 dias ou mais desde a última movimentação. Para OC sem entrada registrada, os dias são contados desde a data de abertura.
+- Os indicadores são alertas operacionais e podem se sobrepor. O sistema não fecha automaticamente uma OC.
+- A segmentação de frente do dashboard também filtra o painel; filtros próprios permitem ver todas as OCs abertas, prontas para conferir, próximas do fim ou sem movimentação.
+- Ao clicar no número da OC no painel, o detalhamento principal é filtrado para aquela ordem.
+- O detalhamento expansível da tabela comparativa ganhou um pouco mais de altura. A lista de fazendas/talhões tem rolagem própria e mantém o título e os indicadores da OC visíveis durante a rolagem.
+- Limiares iniciais do acompanhamento: 80% para próxima do fim e 7 dias para inatividade.
+
+
+V42 — ATR E TAH REALIZADOS POR TALHÃO
+- Incluída consulta à PIMSCS.HISTPRODUC com as fórmulas de PC, AR_CANA2 e ATR fornecidas para a unidade CD_UNID_IND = '1'.
+- O histórico é considerado após 01/01/2026 até a data final selecionada no dashboard.
+- O relacionamento é feito pela chave de fazenda/setor/talhão (CD_UPNIVEL1, CD_UPNIVEL2, CD_UPNIVEL3). Se houver mais de um registro para a mesma chave por safra/tipo de propriedade, o ATR é consolidado ponderando pela TC_CANA.
+- No comparativo, foram acrescentadas as visões ATR (kg ATR/t) e TAH (t ATR/ha), somente como realizado, pois não há valor estimado fornecido.
+- TCH histórico realizado do talhão = TC_CANA / QT_AREA. TAH realizado = ATR x TCH histórico realizado / 1.000.
+- A tabela por OC e a expansão de fazenda/setor/talhão exibem ATR e TAH realizados. O TAH da OC é ponderado pela área dos talhões com informação de ATR.
+- A expansão usa os talhões das OCs que tiveram movimentação na APT_CARGAS no período, inclusive ordens abertas antes da data inicial do filtro.
+- A conexão Oracle precisa ter permissão de leitura em PIMSCS.HISTPRODUC e PIMSCS.UPNIVEL3.
+
+
+V40 — AJUSTES DE EXIBIÇÃO E ASSISTENTE ATR/TAH
+- Cabeçalhos da tabela compactados para ATR Realizado e TAH Realizado, mantendo unidades no detalhamento/descrição.
+- Distância média exibida sempre com uma casa decimal.
+- Assistente responde rankings de melhor/maior ATR e TAH por fazenda e por OC, além de valores específicos quando informada uma fazenda ou OC.
+- Ranking por fazenda: ATR ponderado pela cana histórica de cada talhão; TAH calculado pela produção de ATR dividida pela área dos talhões com dados. Cada talhão é contado uma vez por código fazenda/setor/talhão.
+- Ranking por OC utiliza os indicadores ATR/TAH realizados já consolidados pela área/cana dos talhões da respectiva OC.
+- As respostas respeitam período, situação e filtro de frente selecionados no painel.
+
+
+ATUALIZAÇÃO V43 — DETALHAMENTO E ASSISTENTE
+- O detalhamento expandido da OC exibe tonelada estimada e tonelada realizada da OC lado a lado.
+- A tonelada realizada por talhão só é preenchida quando a consulta APT_CARGAS consegue relacionar fazenda, setor e talhão. Quando esse vínculo não está disponível, o painel mostra o total da OC no resumo e não rateia o realizado por estimativa.
+- A coluna ATR realizado por talhão é ocultada automaticamente quando o ATR disponível se repete em todos os talhões daquela OC; se houver valores diferentes, permanece visível.
+- A assistente reconhece perguntas sobre cana queimada (CD_SIST_COLH = 4) e cana crua (CD_SIST_COLH = 3), contando OCs distintas.
+- Digite “ajuda” ou clique em “Ver perguntas” para ver a lista de perguntas cadastradas. A assistente continua sendo local, baseada em regras e nos dados carregados, sem conexão com um modelo de IA externo.
+
+
+============================================================
+VERSÃO V44 WEB — PUBLICAÇÃO MANUAL NO LINK
+============================================================
+
+Esta versão mantém o painel local e acrescenta o botão "Publicar no link".
+O Oracle continua sendo consultado somente pelo aplicativo local. A hospedagem
+não recebe usuário, senha, DSN ou acesso ao Oracle; recebe somente uma cópia
+compactada dos dados e a planilha de exportação.
+
+PRIMEIRA CONFIGURAÇÃO (UMA ÚNICA VEZ)
+1. Mantenha o config_web.json na mesma pasta do app.py.
+2. Abra config_web.json e copie o valor de upload_token (somente o conteúdo
+   dentro das aspas). Não compartilhe esse arquivo nem o token.
+3. Abra o link seguro de configuração do AppDeploy fornecido junto com esta
+   versão e cole o token no campo ORDENS_SNAPSHOT_TOKEN. Salve.
+4. Depois que a configuração for confirmada, o administrador poderá acessar
+   o painel web.
+
+ATUALIZAÇÃO DO LINK
+1. Abra o painel local pelo INICIAR.bat.
+2. Escolha o período desejado e clique em "Consultar ordens".
+3. Clique em "Publicar no link".
+4. Aguarde a mensagem de sucesso. O endereço web permanece o mesmo.
+
+A publicação envia o período que estiver selecionado no painel local. Para
+publicar a safra completa, use 01/03/2026 até a data atual antes de publicar.
+O link mostra a última publicação recebida e não consulta o Oracle em tempo
+real. Os filtros de data ficam travados no período publicado para evitar
+mostrar resultados incorretos. Os filtros internos, mapa, detalhamento e
+assistente continuam disponíveis para essa cópia de dados.
+
+IMPORTANTE
+- Guarde o V43 como cópia de segurança. Esta é a versão V44 com publicação web.
+- Não apague nem mova config_web.json: ele contém a chave de envio.
+- A hospedagem não abre conexão com o Oracle nem recebe credenciais Oracle.
+- O botão "Publicar no link" só envia dados após uma consulta local bem-sucedida.
+
+
+AJUSTE V47 WEB - PUBLICAÇÃO NO LINK
+- Ajustados os cabeçalhos da chamada de publicação para informar a origem do próprio painel hospedado.
+- Mantida a consulta Oracle local e o botão “Publicar no link”.
+
+
+V47: a consulta local também busca os nomes oficiais das fazendas em PIMSCS.UPNIVEL1 e publica o dicionário de nomes junto com a base.
